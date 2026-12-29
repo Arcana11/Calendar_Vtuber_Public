@@ -3819,7 +3819,7 @@
       "scheduledStart": null,
       "actualStart": null,
       "actualEnd": null,
-      "durationSeconds": 8655,
+      "durationSeconds": 8649,
       "calendarStart": "2026-12-25T11:00:31.000Z",
       "calendarEnd": null,
       "startDelayMinutes": null
@@ -4209,7 +4209,7 @@
       "scheduledStart": null,
       "actualStart": null,
       "actualEnd": null,
-      "durationSeconds": 14771,
+      "durationSeconds": 14781,
       "calendarStart": "2026-12-27T12:00:39.000Z",
       "calendarEnd": null,
       "startDelayMinutes": null
@@ -4566,6 +4566,19 @@
       "startDelayMinutes": null
     },
     {
+      "id": "JKZ7MrmbdiY",
+      "title": "【VALORANT】アドバイス歓迎🔰朝活ばろ #まおとめお 【銀灰まおw/卯夢月めお】",
+      "channelId": "UCxu7SxO5GaB9tDgDIaNGMNA",
+      "status": "upcoming",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 0,
+      "calendarStart": "2026-12-30T00:00:00.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
       "id": "_jhqq9Tpgks",
       "title": "【冬コミ #C109】コミケ中継同時視聴 2日目 【華糖シェリー/ハコネクト】#初見さん大歓迎",
       "channelId": "UCewpvF9-zQyndzbB7t55XnA",
@@ -4601,6 +4614,19 @@
       "actualEnd": null,
       "durationSeconds": 0,
       "calendarStart": "2026-12-30T12:00:00.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "ph-YEFwQ_38",
+      "title": "【#ブルーアーカイブ】完全初見!ブルアカPV鑑賞会🍬【眠甘めるも / ハコネクト / #新人vtuber】",
+      "channelId": "UCjF9JwcBLA3S_J43c6g7Hxg",
+      "status": "upcoming",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 0,
+      "calendarStart": "2026-12-30T13:00:00.000Z",
       "calendarEnd": null,
       "startDelayMinutes": null
     },
