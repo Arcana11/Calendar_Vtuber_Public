@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "month": "2027-10",
+  "streams": [
+    {
+      "id": "9FstlBorJN0",
+      "title": "【#モンスターハンターライズ】盟友とも遊びたい #8【恋世代おとめ/ハコネクト】",
+      "channelId": "UCHZiV_ewlnKeFcP0raBiD7Q",
+      "status": "missing",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 0,
+      "calendarStart": "2027-10-04T11:00:00.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    }
+  ]
+}

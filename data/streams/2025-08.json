@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "month": "2025-08",
+  "streams": [
+    {
+      "id": "O3NzD9qS3EQ",
+      "title": "ビーチブレイバー / 放課後クライマックスガールズ|covered by ハコネクト / ミラ・ルプス × 銀灰まお × 雫川なのか × ちゃまこ",
+      "channelId": "UCR_NmKXLzwhhW3E0tXHJglQ",
+      "status": "past",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 232,
+      "calendarStart": "2025-08-29T12:10:06.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "zuzgxATVE2s",
+      "title": "PARTY ROCK ETERNITY / 八王子P / Project VOLTAGE|covered by ハコネクト / 赤衣アカメ × 星ノ音コロン × リン・ガーネット × 華糖シェリー",
+      "channelId": "UCR_NmKXLzwhhW3E0tXHJglQ",
+      "status": "past",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 173,
+      "calendarStart": "2025-08-29T12:20:06.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "LpWr96C1xQw",
+      "title": "凶夢伝染 / ALI PROJECT|covered by ハコネクト / ソフィ・ローズ × ぺるぽ × 翠森アトリ × 白熊汰べる × 卯夢月めお",
+      "channelId": "UCR_NmKXLzwhhW3E0tXHJglQ",
+      "status": "past",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 262,
+      "calendarStart": "2025-08-29T12:30:06.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    }
+  ]
+}

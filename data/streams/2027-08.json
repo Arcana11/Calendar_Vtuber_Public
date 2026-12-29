@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "month": "2027-08",
+  "streams": [
+    {
+      "id": "9YbQGXP-ZbA",
+      "title": "✼FreeChat✼",
+      "channelId": "UCxu7SxO5GaB9tDgDIaNGMNA",
+      "status": "upcoming",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 0,
+      "calendarStart": "2027-08-13T12:00:00.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "UB0KXV6b6Ws",
+      "title": "〖フリーチャット〗†深淵の地†〖プルヴォワール・ヌル / ハコネクト〗",
+      "channelId": "UCZVbzYgAUSRVWKG3x1Jo0bg",
+      "status": "upcoming",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 0,
+      "calendarStart": "2027-08-22T09:00:00.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    }
+  ]
+}

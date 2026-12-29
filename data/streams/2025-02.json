@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "month": "2025-02",
+  "streams": [
+    {
+      "id": "6iiy448OWWM",
+      "title": "【ときめきメモリアル Girl's Side 2nd Season】#1 何回だって恋をしよう【ぺるぽ/明堂しろね/ハコネクト】",
+      "channelId": "UC85oUgXc5EUMdwkBh3FyWOg",
+      "status": "missing",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 6417,
+      "calendarStart": "2025-02-06T09:00:55.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "Et34LnWAQCI",
+      "title": "【#ハコネクト世界1周旅行】ぺるぽさん、はじめての海外旅行【ぺるぽ/明堂しろね/ハコネクト】",
+      "channelId": "UC85oUgXc5EUMdwkBh3FyWOg",
+      "status": "past",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 3317,
+      "calendarStart": "2025-02-11T10:00:22.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "tPlTrUMQGeI",
+      "title": "【ときめきメモリアル Girl's Side 2nd Season】#2 今日もただ君が好き【ぺるぽ/明堂しろね/ハコネクト】",
+      "channelId": "UC85oUgXc5EUMdwkBh3FyWOg",
+      "status": "missing",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 7613,
+      "calendarStart": "2025-02-16T09:00:12.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    }
+  ]
+}

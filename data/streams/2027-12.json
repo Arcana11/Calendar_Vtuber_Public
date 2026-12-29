@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "month": "2027-12",
+  "streams": [
+    {
+      "id": "TIzpHF7jvH8",
+      "title": "【FreeChat】次回スペース予定：未定【華糖シェリー/ハコネクト】",
+      "channelId": "UCewpvF9-zQyndzbB7t55XnA",
+      "status": "upcoming",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 0,
+      "calendarStart": "2027-12-20T14:59:00.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    }
+  ]
+}

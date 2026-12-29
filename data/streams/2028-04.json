@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "month": "2028-04",
+  "streams": [
+    {
+      "id": "pE3UPqsRT1A",
+      "title": "1週間のスケジュール!【 忍咲ぽぽあ / #新人vtuber 】",
+      "channelId": "UC_LVLHe-RBBEhvWwcwOhRHQ",
+      "status": "upcoming",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 0,
+      "calendarStart": "2028-04-01T11:00:00.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    }
+  ]
+}

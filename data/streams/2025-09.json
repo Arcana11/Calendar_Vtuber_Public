@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "month": "2025-09",
+  "streams": [
+    {
+      "id": "3J_VtJ_0-B8",
+      "title": "『活動休止』病気と休止と今後",
+      "channelId": "UCaGGU-1koAVWS1x_-xIiyOQ",
+      "status": "past",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 2026,
+      "calendarStart": "2025-09-23T11:00:37.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "DlUFCJZrFs0",
+      "title": "【まったり雑談】秋、到来。【ハコネクト/もふやまそらら】#初見歓迎#もふわんちゅーぶ#新人VTuber",
+      "channelId": "UCDC7peoZ2tlm406-0l8iLYw",
+      "status": "missing",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 2700,
+      "calendarStart": "2025-09-25T13:33:11.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "x4R86CEqWPY",
+      "title": "【はじめてのゲーム配信!】ほぼ初見!FallGuysマスターへの道!【ハコネクト/もふやまそらら】#初見歓迎 #もふわんちゅーぶ #初見プレイ",
+      "channelId": "UCDC7peoZ2tlm406-0l8iLYw",
+      "status": "past",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 4421,
+      "calendarStart": "2025-09-27T12:30:41.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    }
+  ]
+}

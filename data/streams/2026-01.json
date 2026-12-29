@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "month": "2026-01",
+  "streams": [
+    {
+      "id": "V4UcfdSHTKQ",
+      "title": "【新年初歌枠&雑談】あけましておめでとっ✨【ハコネクト/もふやまそらら】",
+      "channelId": "UCDC7peoZ2tlm406-0l8iLYw",
+      "status": "past",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 6946,
+      "calendarStart": "2026-01-03T11:01:37.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "Ues7RruQ-FE",
+      "title": "『告知あり』こうして、リンたんは4度目のZERO歳を迎えることになる🐼 #リン・ガーネット生誕祭2026",
+      "channelId": "UCaGGU-1koAVWS1x_-xIiyOQ",
+      "status": "past",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 3522,
+      "calendarStart": "2026-01-06T14:28:51.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "_fZDAl3LBuk",
+      "title": "『誕生日記念配信丨初凸待ち』0人回避なるのか!女ァァ来いぃぃ…❣️ #リン・ガーネット生誕祭2026",
+      "channelId": "UCaGGU-1koAVWS1x_-xIiyOQ",
+      "status": "past",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 9383,
+      "calendarStart": "2026-01-07T11:58:03.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "iiTGexabzjE",
+      "title": "code:wltora ONLINE 3DLIVE Episode:0 2026.01.17 START #codewltora #小日向千虎 #ミラルプス #ハコネクト",
+      "channelId": "UCR_NmKXLzwhhW3E0tXHJglQ",
+      "status": "past",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 41,
+      "calendarStart": "2026-01-15T11:30:46.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "7GeSbhbq0hA",
+      "title": "【code:wltora 3D LIVE「Episode:0」】同時視聴♡どきどきを見届けよう⚡【ハコネクト/もふやまそらら】",
+      "channelId": "UCDC7peoZ2tlm406-0l8iLYw",
+      "status": "missing",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 5696,
+      "calendarStart": "2026-01-17T10:00:11.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "f4y7mhMW00Q",
+      "title": "【#ASMR/3DIO 】久しぶりだから…壊れるまでしてあげる♡ 高速耳かき×囁きで♡ 快楽堕ち不可避┋睡眠導入┋EarCleaning┋Binaural 【リン・ガーネット/ハコネクト】",
+      "channelId": "UCaGGU-1koAVWS1x_-xIiyOQ",
+      "status": "past",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 5437,
+      "calendarStart": "2026-01-18T14:03:52.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "IKdCPUeoOd4",
+      "title": "【雑談】なんでも話してくれていいんだよ♡【ハコネクト/もふやまそらら】#初見歓迎#もふわんちゅーぶ",
+      "channelId": "UCDC7peoZ2tlm406-0l8iLYw",
+      "status": "past",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 4082,
+      "calendarStart": "2026-01-22T13:00:12.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "ZmQBGxsFaKE",
+      "title": "【アニソン&ボカロ縛り】楽しもっ!妹がお兄ちゃんを元気づけるぞいっ✨【ハコネクト/もふやまそらら】#初見歓迎",
+      "channelId": "UCDC7peoZ2tlm406-0l8iLYw",
+      "status": "past",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 4821,
+      "calendarStart": "2026-01-27T11:37:07.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "GS2nLm51t8I",
+      "title": "【あおげ!焼きさんま】冬はやっぱり匠の技だよねっ【ハコネクト/もふやまそらら】",
+      "channelId": "UCDC7peoZ2tlm406-0l8iLYw",
+      "status": "past",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 4916,
+      "calendarStart": "2026-01-31T08:30:51.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    }
+  ]
+}

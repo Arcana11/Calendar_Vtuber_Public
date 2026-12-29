@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "month": "2028-01",
+  "streams": [
+    {
+      "id": "fCp6uVuupM8",
+      "title": "フリーチャット★スケジュール",
+      "channelId": "UCaGGU-1koAVWS1x_-xIiyOQ",
+      "status": "upcoming",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 0,
+      "calendarStart": "2028-01-06T15:00:00.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "D9b8HbwIBsQ",
+      "title": "※2026/1/8更新※ スケジュールと概要欄にイベント情報!",
+      "channelId": "UCFIPVDm8SejRZHkuVOzBmpA",
+      "status": "upcoming",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 0,
+      "calendarStart": "2028-01-31T12:30:00.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    }
+  ]
+}

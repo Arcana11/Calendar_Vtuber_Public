@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "month": "2025-01",
+  "streams": [
+    {
+      "id": "niATaIjESkQ",
+      "title": "【謹賀新年】書初めで2025年の抱負を大発表☆ (おみくじもあるじょ)【ぺるぽ/ハコネクト】",
+      "channelId": "UC85oUgXc5EUMdwkBh3FyWOg",
+      "status": "past",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 5324,
+      "calendarStart": "2025-01-01T00:00:10.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "9AHpoxP5vqQ",
+      "title": "【歌ってみた】TRICK - Ci+LUS(Tokyo 7th シスターズ)【ぺるぽ/銀灰まお/ハコネクト】",
+      "channelId": "UC85oUgXc5EUMdwkBh3FyWOg",
+      "status": "past",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 220,
+      "calendarStart": "2025-01-10T12:15:32.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "pu2RzovAMWU",
+      "title": "【メン限/歌枠】カラオケいこっ♪【ぺるぽ/ハコネクト】",
+      "channelId": "UC85oUgXc5EUMdwkBh3FyWOg",
+      "status": "missing",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 3118,
+      "calendarStart": "2025-01-16T09:00:10.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "p6zIf7zOF_A",
+      "title": "【メン限/同時視聴】想像を絶するこの大残酷を全篇正視できるか「悪魔のいけにえ」【ぺるぽ/明堂しろね/ハコネクト】",
+      "channelId": "UC85oUgXc5EUMdwkBh3FyWOg",
+      "status": "missing",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 6132,
+      "calendarStart": "2025-01-20T09:00:18.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    }
+  ]
+}

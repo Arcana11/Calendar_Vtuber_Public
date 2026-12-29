@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "month": "2027-01",
+  "streams": [
+    {
+      "id": "Utb3waYryk4",
+      "title": "〖 🎂1/4 23:59まで!〗誕生日グッズ2026発売中!!",
+      "channelId": "UCIQsiulMw70eRex4cXRAx2A",
+      "status": "upcoming",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 0,
+      "calendarStart": "2027-01-04T14:59:00.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "zdLS_NBAMs4",
+      "title": "メンバーシップ特典まとめです♡",
+      "channelId": "UCf0XdGC_TkebEQfoo63lg3A",
+      "status": "missing",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 0,
+      "calendarStart": "2027-01-22T15:00:00.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    }
+  ]
+}

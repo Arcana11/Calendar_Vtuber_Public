@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "month": "2025-10",
+  "streams": [
+    {
+      "id": "9VeJ_U5In9w",
+      "title": "【マック月見バーガー食レポ雑談】いつきみにあえるのかな♡【ハコネクト/もふやまそらら】",
+      "channelId": "UCDC7peoZ2tlm406-0l8iLYw",
+      "status": "past",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 4341,
+      "calendarStart": "2025-10-03T11:00:21.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "F_VqlFRb4sY",
+      "title": "【FallGuys】2回目のへたくそゲームやさん。開店。【ハコネクト/もふやまそらら】#初見歓迎 #初見プレイ",
+      "channelId": "UCDC7peoZ2tlm406-0l8iLYw",
+      "status": "past",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 7561,
+      "calendarStart": "2025-10-04T14:34:36.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "AQrhMiO4Q3s",
+      "title": "ハコネクト公式ユニット「code:wltora」から美少女オオカミVTuberミラ・ルプスがマチ★アソビにやってきた!",
+      "channelId": "UCR_NmKXLzwhhW3E0tXHJglQ",
+      "status": "past",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 2875,
+      "calendarStart": "2025-10-19T08:22:45.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "6tD7ZyQgSBA",
+      "title": "月曜日、だいじょうぶですか?【ハコネクト/.もふやまそらら】",
+      "channelId": "UCDC7peoZ2tlm406-0l8iLYw",
+      "status": "past",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 3216,
+      "calendarStart": "2025-10-26T16:25:52.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "7Fq071K1bPk",
+      "title": "【テスト】初めての歌枠【ハコネクト/もふやまそらら】",
+      "channelId": "UCDC7peoZ2tlm406-0l8iLYw",
+      "status": "past",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 3516,
+      "calendarStart": "2025-10-27T12:32:11.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    }
+  ]
+}

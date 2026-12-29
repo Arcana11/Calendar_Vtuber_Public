@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "month": "2025-11",
+  "streams": [
+    {
+      "id": "XbLS0H1gAEk",
+      "title": "【歌枠】一週間おつかれさま!【ハコネクト/もふやまそらら】",
+      "channelId": "UCDC7peoZ2tlm406-0l8iLYw",
+      "status": "past",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 3471,
+      "calendarStart": "2025-11-01T11:16:41.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "tK5DBQBUi98",
+      "title": "【完全初見】あおげ!焼きさんま🐟さんま屋さんで1位になりたい!【ハコネクト/もふやまそらら】#初見プレイ",
+      "channelId": "UCDC7peoZ2tlm406-0l8iLYw",
+      "status": "past",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 4692,
+      "calendarStart": "2025-11-04T11:01:22.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "VVfv-KIgN00",
+      "title": "【歌枠】オタクが一般人にカラオケに誘われたとき、ギリ歌える曲🎶【ハコネクト/もふやまそらら】",
+      "channelId": "UCDC7peoZ2tlm406-0l8iLYw",
+      "status": "past",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 5691,
+      "calendarStart": "2025-11-18T12:00:46.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    }
+  ]
+}

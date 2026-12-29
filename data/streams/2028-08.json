@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "month": "2028-08",
+  "streams": [
+    {
+      "id": "E-FarQGc2K4",
+      "title": "【フリーチャット】適当に考えておいて【恋世代おとめ/ハコネクト】",
+      "channelId": "UCHZiV_ewlnKeFcP0raBiD7Q",
+      "status": "upcoming",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 0,
+      "calendarStart": "2028-08-03T15:39:05.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "gfqhfum-L7U",
+      "title": "˚*.꒰ free chat ꒱.*˚",
+      "channelId": "UCt0-gubsgxcYTGc8MsJSaHw",
+      "status": "upcoming",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 0,
+      "calendarStart": "2028-08-26T23:27:00.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "month": "2028-12",
+  "streams": [
+    {
+      "id": "8A8T7ZYQw7s",
+      "title": "宣伝🎀 リンたんの FANBOX【限定ボイス・戯言・通話】",
+      "channelId": "UCaGGU-1koAVWS1x_-xIiyOQ",
+      "status": "upcoming",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 0,
+      "calendarStart": "2028-12-18T07:15:00.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "2coD5SumdzM",
+      "title": "꒰ 12/21~12/27スケジュール ꒱",
+      "channelId": "UCjF9JwcBLA3S_J43c6g7Hxg",
+      "status": "missing",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 0,
+      "calendarStart": "2028-12-30T15:10:00.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "JL4uW4UItlo",
+      "title": "꒰ 12/21~12/27スケジュール ꒱",
+      "channelId": "UCjF9JwcBLA3S_J43c6g7Hxg",
+      "status": "missing",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 0,
+      "calendarStart": "2028-12-30T15:50:00.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "jP8Bh5APLLI",
+      "title": "︎︎꒰ 12/28~1/3スケジュール ꒱",
+      "channelId": "UCjF9JwcBLA3S_J43c6g7Hxg",
+      "status": "upcoming",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 0,
+      "calendarStart": "2028-12-31T14:20:00.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    }
+  ]
+}
