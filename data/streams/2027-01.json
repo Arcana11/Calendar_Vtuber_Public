@@ -3,6 +3,19 @@
   "month": "2027-01",
   "streams": [
     {
+      "id": "abKoe5ehpVw",
+      "title": "【 お絵かき配信 ￤雑談 】描初め🔅あけましておめでとう【銀灰まお】",
+      "channelId": "UCxu7SxO5GaB9tDgDIaNGMNA",
+      "status": "upcoming",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 0,
+      "calendarStart": "2027-01-01T01:00:00.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
       "id": "Zv627N0gXis",
       "title": "【2027年初配信】新年の計画&2026年の振り返り【華糖シェリー/ハコネクト】 #雑談 #初見さん大歓迎",
       "channelId": "UCewpvF9-zQyndzbB7t55XnA",
