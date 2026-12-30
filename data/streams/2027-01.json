@@ -3,6 +3,32 @@
   "month": "2027-01",
   "streams": [
     {
+      "id": "Zv627N0gXis",
+      "title": "【2027年初配信】新年の計画&2026年の振り返り【華糖シェリー/ハコネクト】 #雑談 #初見さん大歓迎",
+      "channelId": "UCewpvF9-zQyndzbB7t55XnA",
+      "status": "upcoming",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 0,
+      "calendarStart": "2027-01-02T05:00:00.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "muQHbKJmF9M",
+      "title": "【 #推心ラジ 】華糖シェリーの推心理学ラジオ #33【夜活/雑談/睡眠導入】#初見さん大歓迎 ハコネクト",
+      "channelId": "UCewpvF9-zQyndzbB7t55XnA",
+      "status": "upcoming",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 0,
+      "calendarStart": "2027-01-04T12:00:00.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
       "id": "Utb3waYryk4",
       "title": "〖 🎂1/4 23:59まで!〗誕生日グッズ2026発売中!!",
       "channelId": "UCIQsiulMw70eRex4cXRAx2A",
