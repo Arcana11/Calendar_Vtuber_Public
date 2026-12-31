@@ -3,6 +3,32 @@
   "month": "2027-01",
   "streams": [
     {
+      "id": "vY07pPh-kfA",
+      "title": "【雑談】旧ビジュアルラスト配信!年末振り返りSP!!のメン限【赤衣アカメ】#アカメらいぶ",
+      "channelId": "UCf0XdGC_TkebEQfoo63lg3A",
+      "status": "past",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 4253,
+      "calendarStart": "2026-12-31T15:13:58.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "ulTTQep6eSk",
+      "title": "【雑談】🎍新年一発目の初笑いを奪うぞおおおおおお2027初めまして。【 白熊汰べる / ハコネクト 】",
+      "channelId": "UCKqRDf_aLT9kQkuLWkC0HWw",
+      "status": "past",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 7507,
+      "calendarStart": "2026-12-31T16:17:58.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
       "id": "abKoe5ehpVw",
       "title": "【 お絵かき配信 ￤雑談 】描初め🔅あけましておめでとう【銀灰まお】",
       "channelId": "UCxu7SxO5GaB9tDgDIaNGMNA",
@@ -29,6 +55,19 @@
       "startDelayMinutes": null
     },
     {
+      "id": "LZnQb1ObQAY",
+      "title": "〖#雑談〗今年もかわいいVTuberちゃんをよろしくお願いします🎍〖プルヴォワール・ヌル / ハコネクト〗",
+      "channelId": "UCZVbzYgAUSRVWKG3x1Jo0bg",
+      "status": "upcoming",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 0,
+      "calendarStart": "2027-01-01T01:00:00.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
       "id": "jlJIz8dqFR0",
       "title": "【ELDEN RING】完全初見エルデンリング!打倒接ぎ木のゴドリック!!【赤衣アカメ】#アカメらいぶ",
       "channelId": "UCf0XdGC_TkebEQfoo63lg3A",
@@ -38,6 +77,19 @@
       "actualEnd": null,
       "durationSeconds": 0,
       "calendarStart": "2027-01-01T02:00:00.000Z",
+      "calendarEnd": null,
+      "startDelayMinutes": null
+    },
+    {
+      "id": "KF-X4VZQ0qo",
+      "title": "【#雑談】新年のご挨拶!明堂神社へようこそ!おみくじde開運配信⛩️【明堂しろね/ハコネクト】",
+      "channelId": "UCI-aDQ7k0Ghd9JlFv_qzB7w",
+      "status": "upcoming",
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "durationSeconds": 0,
+      "calendarStart": "2027-01-01T03:00:00.000Z",
       "calendarEnd": null,
       "startDelayMinutes": null
     },
